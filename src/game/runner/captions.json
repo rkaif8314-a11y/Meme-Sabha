@@ -52,252 +52,252 @@
     },
     {
       "id": 11,
+      "text": "Yeh run tha ya moving darshan?",
+      "spice": "mild"
+    },
+    {
+      "id": 12,
+      "text": "Samosa lene gaye the, seedha dharti se mile.",
+      "spice": "mild"
+    },
+    {
+      "id": 13,
+      "text": "Ek lane chhodi, doosri ne welcome kar diya.",
+      "spice": "mild"
+    },
+    {
+      "id": 14,
+      "text": "Speed badhi, planning wahi purani.",
+      "spice": "mild"
+    },
+    {
+      "id": 15,
+      "text": "Aaj toh helmet bhi confuse hai.",
+      "spice": "mild"
+    },
+    {
+      "id": 16,
+      "text": "Bhai ka map ulta khul gaya.",
+      "spice": "mild"
+    },
+    {
+      "id": 17,
+      "text": "Obstacle ne pehle hi hello bol diya tha.",
+      "spice": "mild"
+    },
+    {
+      "id": 18,
+      "text": "Kya smooth entry thi, bas exit thodi rough thi.",
+      "spice": "mild"
+    },
+    {
+      "id": 19,
+      "text": "Aaj ka traffic update: runner missing.",
+      "spice": "mild"
+    },
+    {
+      "id": 20,
+      "text": "Chalo, warm-up toh ho gaya!",
+      "spice": "mild"
+    },
+    {
+      "id": 21,
       "text": "Oho! Entry hero wali, exit zero wali!",
       "spice": "medium"
     },
     {
-      "id": 12,
+      "id": 22,
       "text": "Dimaag fast tha, reaction buffering mein reh gaya.",
       "spice": "medium"
     },
     {
-      "id": 13,
+      "id": 23,
       "text": "Road ne bola: aaj tera test hai beta.",
       "spice": "medium"
     },
     {
-      "id": 14,
+      "id": 24,
       "text": "Itna fisle ki floor ne bhi sorry bol diya.",
       "spice": "medium"
     },
     {
-      "id": 15,
+      "id": 25,
       "text": "Jugaad ka warranty card kahan hai?",
       "spice": "medium"
     },
     {
-      "id": 16,
+      "id": 26,
       "text": "Aaj toh GPS bhi bol raha: main nahi jaanta.",
       "spice": "medium"
     },
     {
-      "id": 17,
+      "id": 27,
       "text": "Bhai ka confidence 4K, landing 144p.",
       "spice": "medium"
     },
     {
-      "id": 18,
+      "id": 28,
       "text": "Chappal bhi soch rahi: main kyun aayi?",
       "spice": "medium"
     },
     {
-      "id": 19,
+      "id": 29,
       "text": "Neta ji ka vaada aur tumhara jump—dono hawa mein.",
       "spice": "medium"
     },
     {
-      "id": 20,
+      "id": 30,
       "text": "Auntie ki nazar se bach sakte ho, obstacle se nahi.",
       "spice": "medium"
     },
     {
-      "id": 21,
+      "id": 31,
+      "text": "Bhai ne reflex ko airplane mode pe daal diya.",
+      "spice": "medium"
+    },
+    {
+      "id": 32,
+      "text": "Road ka interview tha, tum reject ho gaye.",
+      "spice": "medium"
+    },
+    {
+      "id": 33,
+      "text": "Aaj toh samosa bhi tumse door bhaag raha hai.",
+      "spice": "medium"
+    },
+    {
+      "id": 34,
+      "text": "Itni jaldi toh deadline bhi nahi aati.",
+      "spice": "medium"
+    },
+    {
+      "id": 35,
+      "text": "Mic pakda nahi, seedha zameen pakad li.",
+      "spice": "medium"
+    },
+    {
+      "id": 36,
+      "text": "Chacha Anchor ko breaking news mil gayi.",
+      "spice": "medium"
+    },
+    {
+      "id": 37,
+      "text": "Lane badli, lekin kismat nahi.",
+      "spice": "medium"
+    },
+    {
+      "id": 38,
+      "text": "Tumhare footwork ko traffic cone ne rate kiya: 2/10.",
+      "spice": "medium"
+    },
+    {
+      "id": 39,
+      "text": "Bhai ka strategy meeting abhi pending hai.",
+      "spice": "medium"
+    },
+    {
+      "id": 40,
+      "text": "Aaj ka stunt sponsor: gravity.",
+      "spice": "medium"
+    },
+    {
+      "id": 41,
       "text": "Arre o speed ke sultan, zameen se dosti kar li?",
       "spice": "full"
     },
     {
-      "id": 22,
+      "id": 42,
       "text": "Kya re champion, steering sapne mein chala raha tha?",
       "spice": "full"
     },
     {
-      "id": 23,
+      "id": 43,
       "text": "Aisi landing dekh ke trampoline ne resign kar diya.",
       "spice": "full"
     },
     {
-      "id": 24,
+      "id": 44,
       "text": "Bhai ka dimaag airplane mode pe tha kya?",
       "spice": "full"
     },
     {
-      "id": 25,
+      "id": 45,
       "text": "Jugaad ne bhi haath jod diye, bas kar guru!",
       "spice": "full"
     },
     {
-      "id": 26,
+      "id": 46,
       "text": "Itna overconfidence toh chai mein biscuit ka bhi nahi hota.",
       "spice": "full"
     },
     {
-      "id": 27,
+      "id": 47,
       "text": "Aaj toh tumhara gameplay dekh ke traffic cone hans pada.",
       "spice": "full"
     },
     {
-      "id": 28,
-      "text": "Mic pakad ke bhaage, par logic ghar pe chhod aaye.",
-      "spice": "full"
-    },
-    {
-      "id": 29,
+      "id": 48,
       "text": "Hero banne nikle the, blooper reel ban gayi.",
       "spice": "full"
     },
     {
-      "id": 30,
+      "id": 49,
       "text": "Aaj ka award: sabse tez girne wale ko!",
       "spice": "full"
     },
     {
-      "id": 31,
-      "text": "Chalte chalte plot twist aa gaya!",
-      "spice": "full"
-    },
-    {
-      "id": 32,
-      "text": "Kya timing hai, wah re wah!",
-      "spice": "full"
-    },
-    {
-      "id": 33,
-      "text": "Bach ke beta, road ka mood kharab hai!",
-      "spice": "full"
-    },
-    {
-      "id": 34,
-      "text": "Aaj toh kismat ne bhi unfollow kar diya.",
-      "spice": "full"
-    },
-    {
-      "id": 35,
-      "text": "Chalte chalte plot twist aa gaya!",
-      "spice": "full"
-    },
-    {
-      "id": 36,
-      "text": "Kya timing hai, wah re wah!",
-      "spice": "full"
-    },
-    {
-      "id": 37,
-      "text": "Bach ke beta, road ka mood kharab hai!",
-      "spice": "full"
-    },
-    {
-      "id": 38,
-      "text": "Aaj toh kismat ne bhi unfollow kar diya.",
-      "spice": "full"
-    },
-    {
-      "id": 39,
-      "text": "Chalte chalte plot twist aa gaya!",
-      "spice": "full"
-    },
-    {
-      "id": 40,
-      "text": "Kya timing hai, wah re wah!",
-      "spice": "full"
-    },
-    {
-      "id": 41,
-      "text": "Bach ke beta, road ka mood kharab hai!",
-      "spice": "full"
-    },
-    {
-      "id": 42,
-      "text": "Aaj toh kismat ne bhi unfollow kar diya.",
-      "spice": "full"
-    },
-    {
-      "id": 43,
-      "text": "Chalte chalte plot twist aa gaya!",
-      "spice": "full"
-    },
-    {
-      "id": 44,
-      "text": "Kya timing hai, wah re wah!",
-      "spice": "full"
-    },
-    {
-      "id": 45,
-      "text": "Bach ke beta, road ka mood kharab hai!",
-      "spice": "full"
-    },
-    {
-      "id": 46,
-      "text": "Aaj toh kismat ne bhi unfollow kar diya.",
-      "spice": "full"
-    },
-    {
-      "id": 47,
-      "text": "Chalte chalte plot twist aa gaya!",
-      "spice": "full"
-    },
-    {
-      "id": 48,
-      "text": "Kya timing hai, wah re wah!",
-      "spice": "full"
-    },
-    {
-      "id": 49,
-      "text": "Bach ke beta, road ka mood kharab hai!",
-      "spice": "full"
-    },
-    {
       "id": 50,
-      "text": "Aaj toh kismat ne bhi unfollow kar diya.",
+      "text": "Road ne tumhe speed breaker nahi, full stop bana diya.",
       "spice": "full"
     },
     {
       "id": 51,
-      "text": "Chalte chalte plot twist aa gaya!",
+      "text": "Bhai, tumse zyada stable toh free Wi-Fi hai.",
       "spice": "full"
     },
     {
       "id": 52,
-      "text": "Kya timing hai, wah re wah!",
+      "text": "Aankh khuli thi ya demo mode chal raha tha?",
       "spice": "full"
     },
     {
       "id": 53,
-      "text": "Bach ke beta, road ka mood kharab hai!",
+      "text": "Obstacle ko dodge karna tha, rishta nahi jodna tha.",
       "spice": "full"
     },
     {
       "id": 54,
-      "text": "Aaj toh kismat ne bhi unfollow kar diya.",
+      "text": "Itna fisle ki Google Maps ne route cancel kar diya.",
       "spice": "full"
     },
     {
       "id": 55,
-      "text": "Chalte chalte plot twist aa gaya!",
+      "text": "Kya run kiya—bas zameen tak ka direct route!",
       "spice": "full"
     },
     {
       "id": 56,
-      "text": "Kya timing hai, wah re wah!",
+      "text": "Auntie ne bola tha dheere, par tumne suna hi nahi.",
       "spice": "full"
     },
     {
       "id": 57,
-      "text": "Bach ke beta, road ka mood kharab hai!",
+      "text": "Tumhara reflex toh sarkari file se bhi slow nikla.",
       "spice": "full"
     },
     {
       "id": 58,
-      "text": "Aaj toh kismat ne bhi unfollow kar diya.",
+      "text": "Jugaad ka jugaad bhi fail ho gaya.",
       "spice": "full"
     },
     {
       "id": 59,
-      "text": "Chalte chalte plot twist aa gaya!",
+      "text": "Aaj tumhari performance pe chappal ne clap kiya.",
       "spice": "full"
     },
     {
       "id": 60,
-      "text": "Kya timing hai, wah re wah!",
+      "text": "Bas bhai, ab toh road bhi maafi maang rahi hai.",
       "spice": "full"
     }
   ]
