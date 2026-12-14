@@ -1,0 +1,17 @@
+{
+  "name": "Meme Sabha",
+  "short_name": "Meme Sabha",
+  "description": "Hindi comedy sound battles",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10101c",
+  "theme_color": "#10101c",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
