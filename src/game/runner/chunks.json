@@ -181,6 +181,11 @@
         "lane": 1,
         "type": "coin",
         "row": 2
+      },
+      {
+        "lane": 1,
+        "type": "multiplier",
+        "row": 2
       }
     ]
   },
