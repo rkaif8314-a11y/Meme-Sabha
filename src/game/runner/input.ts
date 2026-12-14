@@ -7,7 +7,7 @@ export class RunnerInput {
  private pointerDown=(e:PointerEvent)=>{this.downAt={x:e.clientX,y:e.clientY};};
  private pointerUp=(e:PointerEvent)=>{if(!this.downAt)return;const dx=e.clientX-this.downAt.x,dy=e.clientY-this.downAt.y;this.downAt=null;if(Math.max(Math.abs(dx),Math.abs(dy))<24)return;this.push(Math.abs(dx)>Math.abs(dy)?(dx<0?'left':'right'):(dy<0?'jump':'slide'));};
  private keyDown=(e:KeyboardEvent)=>{const a=this.keys[e.key];if(a){e.preventDefault();this.push(a);}};
- push(action:RunnerAction){const now=performance.now();this.queue.push({action,at:now});this.flush(now);}
+ push(action:RunnerAction){const now=performance.now();this.queue.push({action,at:now});}
  flush(now=performance.now()){this.queue=this.queue.filter(x=>now-x.at<=150);const item=this.queue.shift();if(item)this.onAction(item.action);}
  destroy(){this.target.removeEventListener('pointerdown',this.pointerDown);this.target.removeEventListener('pointerup',this.pointerUp);window.removeEventListener('keydown',this.keyDown);this.queue=[];}
 }
