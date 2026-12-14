@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "check:runner": "node scripts/check-runner-data.mjs",
+    "check:sounds": "node scripts/check-sound-licenses.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",
