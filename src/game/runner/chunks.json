@@ -1,0 +1,322 @@
+[
+  {
+    "name": "split-gate",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "barricade",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "dustbin",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "name": "middle-bus",
+    "objects": [
+      {
+        "lane": 1,
+        "type": "bus",
+        "row": 0
+      },
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 1
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "name": "jump-and-collect",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "speedbreaker",
+        "row": 0
+      },
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 1
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "cow",
+        "row": 0
+      }
+    ]
+  },
+  {
+    "name": "banner-alley",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "banner",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "flyover",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "name": "rickshaw-wall",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "auto",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 1
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "name": "podium-chaos",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "podium",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "chappal",
+        "row": 0
+      }
+    ]
+  },
+  {
+    "name": "samosa-trail",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 1
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 2
+      }
+    ]
+  },
+  {
+    "name": "cow-crossing",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "cow",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "barricade",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "magnet",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "name": "flyover-run",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "flyover",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 1
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "name": "double-trouble",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "dustbin",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "banner",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "name": "shield-lane",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "speedbreaker",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 0,
+        "type": "shield",
+        "row": 1
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "name": "rocket-route",
+    "objects": [
+      {
+        "lane": 0,
+        "type": "bus",
+        "row": 0
+      },
+      {
+        "lane": 1,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "coin",
+        "row": 0
+      },
+      {
+        "lane": 2,
+        "type": "jetpack",
+        "row": 1
+      }
+    ]
+  }
+]
