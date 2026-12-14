@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:dark}body{background:#10101c;color:#fff;min-height:100vh}button:focus-visible,input:focus-visible{outline:3px solid #fbbf24;outline-offset:3px}.glass{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(16px)}
