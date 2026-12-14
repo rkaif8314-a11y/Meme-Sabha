@@ -1,0 +1,184 @@
+[
+  {
+    "id": "baigan",
+    "name": "Aayein? Baigan!",
+    "line": "Aayein? Baigan! Yeh kya kar diya bhai?",
+    "events": [
+      "crash",
+      "nearMiss",
+      "chaos"
+    ]
+  },
+  {
+    "id": "bhupendra-jogi",
+    "name": "Bhupendra Jogi",
+    "line": "Naam mein kya rakha hai? Score batao!",
+    "events": [
+      "highScore",
+      "coin10"
+    ]
+  },
+  {
+    "id": "just-looking-wow",
+    "name": "Just looking like a wow",
+    "line": "Just looking like a wow! Kya run hai!",
+    "events": [
+      "highScore",
+      "combo10",
+      "combo25"
+    ]
+  },
+  {
+    "id": "moye-moye",
+    "name": "Moye Moye",
+    "line": "Moye Moye… run ka ant yahin hua.",
+    "events": [
+      "gameOver",
+      "crash"
+    ]
+  },
+  {
+    "id": "aukaat",
+    "name": "Aukaat dikha di",
+    "line": "Obstacle ne aukaat dikha di!",
+    "events": [
+      "crash"
+    ]
+  },
+  {
+    "id": "are-baap-re",
+    "name": "Are baap re!",
+    "line": "Are baap re! Itna close kaise?",
+    "events": [
+      "nearMiss",
+      "chaos"
+    ]
+  },
+  {
+    "id": "control-uday",
+    "name": "Control Uday",
+    "line": "Control Uday, control! Lane sambhaal!",
+    "events": [
+      "slide",
+      "jump",
+      "nearMiss"
+    ]
+  },
+  {
+    "id": "gormint",
+    "name": "Gormint",
+    "line": "Yeh sab gormint ki galti hai!",
+    "events": [
+      "crash",
+      "gameOver"
+    ]
+  },
+  {
+    "id": "dhak-dhak",
+    "name": "Dhak dhak",
+    "line": "Mereko toh dhak-dhak horela hai!",
+    "events": [
+      "nearMiss",
+      "chaos"
+    ]
+  },
+  {
+    "id": "chronology",
+    "name": "Chronology samajhiye",
+    "line": "Pehle jump, phir crash. Chronology samajhiye!",
+    "events": [
+      "crash"
+    ]
+  },
+  {
+    "id": "behaviour",
+    "name": "What is this behaviour?",
+    "line": "What is this behaviour, runner sahab?",
+    "events": [
+      "gameOver",
+      "crash"
+    ]
+  },
+  {
+    "id": "systumm",
+    "name": "Systumm",
+    "line": "Systumm hang ho gaya kya?",
+    "events": [
+      "crash",
+      "gameOver"
+    ]
+  },
+  {
+    "id": "kehna-kya",
+    "name": "Kehna kya chahte ho?",
+    "line": "Arey kehna kya chahte ho? Seedha bhaago!",
+    "events": [
+      "slide",
+      "jump"
+    ]
+  },
+  {
+    "id": "paisa",
+    "name": "Paisa ho toh",
+    "line": "Bhai, paisa ho toh revive bhi ho sakta hai!",
+    "events": [
+      "coin10",
+      "highScore"
+    ]
+  },
+  {
+    "id": "jigri-yaar",
+    "name": "Jigri yaar",
+    "line": "Jigri yaar, itna bhi mat uda!",
+    "events": [
+      "jump",
+      "slide",
+      "combo5"
+    ]
+  },
+  {
+    "id": "krrish",
+    "name": "Krrish ka gaana",
+    "line": "Le beta, Krrish ka gaana sunega? Combo!",
+    "events": [
+      "combo10",
+      "combo25",
+      "highScore"
+    ]
+  },
+  {
+    "id": "jaldi",
+    "name": "Jaldi the late",
+    "line": "Jaldi the late! Speed badha bhai!",
+    "events": [
+      "chaos",
+      "combo5"
+    ]
+  },
+  {
+    "id": "bacha-hai",
+    "name": "Bacha hai tu mera",
+    "line": "Bacha hai tu mera… par obstacle se bach nahi paaya!",
+    "events": [
+      "crash",
+      "gameOver"
+    ]
+  },
+  {
+    "id": "six-seven",
+    "name": "Six-seven",
+    "line": "Six-seven! Combo ka scene alag hai!",
+    "events": [
+      "combo10",
+      "combo25"
+    ]
+  },
+  {
+    "id": "haaland",
+    "name": "Haaland chase",
+    "line": "Haaland mode ON — chaser aa gaya!",
+    "events": [
+      "chaos"
+    ]
+  }
+]
