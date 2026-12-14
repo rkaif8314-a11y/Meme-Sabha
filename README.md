@@ -46,3 +46,8 @@ Do not assume political speech clips or memes are royalty-free. Uploads/IndexedD
 Punch up at situations and fictional archetypes, never protected groups. No slurs, sexual content, or targeted harassment.
 
 > Parody. All characters are fictional.
+
+
+## New main mode: Sabha Runner
+
+A Phaser 3 endless three-lane runner is available at `/runner`. See [README-RUNNER.md](./README-RUNNER.md) for controls, mechanics, audio implementation and current limitations.

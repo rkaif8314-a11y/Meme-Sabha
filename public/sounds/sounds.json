@@ -97,5 +97,1450 @@
       "desi-bgm"
     ],
     "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jump-1",
+    "file": null,
+    "title": "Hup!",
+    "category": "jump",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jump"
+    ],
+    "event": "jump",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jump-2",
+    "file": null,
+    "title": "Boing!",
+    "category": "jump",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jump"
+    ],
+    "event": "jump",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jump-3",
+    "file": null,
+    "title": "Upar chalo!",
+    "category": "jump",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jump"
+    ],
+    "event": "jump",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jump-4",
+    "file": null,
+    "title": "Oye jump!",
+    "category": "jump",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jump"
+    ],
+    "event": "jump",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jump-5",
+    "file": null,
+    "title": "Hawa mein!",
+    "category": "jump",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jump"
+    ],
+    "event": "jump",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-slide-1",
+    "file": null,
+    "title": "Swoosh!",
+    "category": "slide",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "slide"
+    ],
+    "event": "slide",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-slide-2",
+    "file": null,
+    "title": "Neeche ho ja!",
+    "category": "slide",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "slide"
+    ],
+    "event": "slide",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-slide-3",
+    "file": null,
+    "title": "Nikal le!",
+    "category": "slide",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "slide"
+    ],
+    "event": "slide",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-slide-4",
+    "file": null,
+    "title": "Zameen se chipak!",
+    "category": "slide",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "slide"
+    ],
+    "event": "slide",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-slide-5",
+    "file": null,
+    "title": "Phisss!",
+    "category": "slide",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "slide"
+    ],
+    "event": "slide",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-lane-change-1",
+    "file": null,
+    "title": "Whoosh!",
+    "category": "lane-change",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "lane-change"
+    ],
+    "event": "lane-change",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-lane-change-2",
+    "file": null,
+    "title": "Side ho!",
+    "category": "lane-change",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "lane-change"
+    ],
+    "event": "lane-change",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-lane-change-3",
+    "file": null,
+    "title": "Idhar se!",
+    "category": "lane-change",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "lane-change"
+    ],
+    "event": "lane-change",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-lane-change-4",
+    "file": null,
+    "title": "Udhar nikal!",
+    "category": "lane-change",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "lane-change"
+    ],
+    "event": "lane-change",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-lane-change-5",
+    "file": null,
+    "title": "Lane switch!",
+    "category": "lane-change",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "lane-change"
+    ],
+    "event": "lane-change",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-pickup-1",
+    "file": null,
+    "title": "Ting!",
+    "category": "coin-pickup",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-pickup"
+    ],
+    "event": "coin-pickup",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-pickup-2",
+    "file": null,
+    "title": "Samosa mila!",
+    "category": "coin-pickup",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-pickup"
+    ],
+    "event": "coin-pickup",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-pickup-3",
+    "file": null,
+    "title": "Wah bhai!",
+    "category": "coin-pickup",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-pickup"
+    ],
+    "event": "coin-pickup",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-pickup-4",
+    "file": null,
+    "title": "Coin chamka!",
+    "category": "coin-pickup",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-pickup"
+    ],
+    "event": "coin-pickup",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-pickup-5",
+    "file": null,
+    "title": "Chik!",
+    "category": "coin-pickup",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-pickup"
+    ],
+    "event": "coin-pickup",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-10th-1",
+    "file": null,
+    "title": "Wah wah!",
+    "category": "coin-10th",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-10th"
+    ],
+    "event": "coin-10th",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-10th-2",
+    "file": null,
+    "title": "Das ka dum!",
+    "category": "coin-10th",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-10th"
+    ],
+    "event": "coin-10th",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-10th-3",
+    "file": null,
+    "title": "Samosa party!",
+    "category": "coin-10th",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-10th"
+    ],
+    "event": "coin-10th",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-10th-4",
+    "file": null,
+    "title": "Kya collection hai!",
+    "category": "coin-10th",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-10th"
+    ],
+    "event": "coin-10th",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-coin-10th-5",
+    "file": null,
+    "title": "Dhol bajao!",
+    "category": "coin-10th",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "coin-10th"
+    ],
+    "event": "coin-10th",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-near-miss-1",
+    "file": null,
+    "title": "Bach gaya!",
+    "category": "near-miss",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "near-miss"
+    ],
+    "event": "near-miss",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-near-miss-2",
+    "file": null,
+    "title": "O teri!",
+    "category": "near-miss",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "near-miss"
+    ],
+    "event": "near-miss",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-near-miss-3",
+    "file": null,
+    "title": "Baalo baal!",
+    "category": "near-miss",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "near-miss"
+    ],
+    "event": "near-miss",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-near-miss-4",
+    "file": null,
+    "title": "Uff!",
+    "category": "near-miss",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "near-miss"
+    ],
+    "event": "near-miss",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-near-miss-5",
+    "file": null,
+    "title": "Narrow escape!",
+    "category": "near-miss",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "near-miss"
+    ],
+    "event": "near-miss",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-crash-1",
+    "file": null,
+    "title": "Dhadaam!",
+    "category": "crash",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "crash"
+    ],
+    "event": "crash",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-crash-2",
+    "file": null,
+    "title": "Oof!",
+    "category": "crash",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "crash"
+    ],
+    "event": "crash",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-crash-3",
+    "file": null,
+    "title": "Gir gaya!",
+    "category": "crash",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "crash"
+    ],
+    "event": "crash",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-crash-4",
+    "file": null,
+    "title": "System crash!",
+    "category": "crash",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "crash"
+    ],
+    "event": "crash",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-crash-5",
+    "file": null,
+    "title": "Arey re re!",
+    "category": "crash",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "crash"
+    ],
+    "event": "crash",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-game-over-1",
+    "file": null,
+    "title": "Khatam tata!",
+    "category": "game-over",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "game-over"
+    ],
+    "event": "game-over",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-game-over-2",
+    "file": null,
+    "title": "Bas ho gaya!",
+    "category": "game-over",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "game-over"
+    ],
+    "event": "game-over",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-game-over-3",
+    "file": null,
+    "title": "Dukh hi dukh!",
+    "category": "game-over",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "game-over"
+    ],
+    "event": "game-over",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-game-over-4",
+    "file": null,
+    "title": "Phir kabhi!",
+    "category": "game-over",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "game-over"
+    ],
+    "event": "game-over",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-game-over-5",
+    "file": null,
+    "title": "Game over ji!",
+    "category": "game-over",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "game-over"
+    ],
+    "event": "game-over",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-new-high-score-1",
+    "file": null,
+    "title": "Wah ustad!",
+    "category": "new-high-score",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "new-high-score"
+    ],
+    "event": "new-high-score",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-new-high-score-2",
+    "file": null,
+    "title": "Record tod diya!",
+    "category": "new-high-score",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "new-high-score"
+    ],
+    "event": "new-high-score",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-new-high-score-3",
+    "file": null,
+    "title": "Champion entry!",
+    "category": "new-high-score",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "new-high-score"
+    ],
+    "event": "new-high-score",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-new-high-score-4",
+    "file": null,
+    "title": "Kya baat hai!",
+    "category": "new-high-score",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "new-high-score"
+    ],
+    "event": "new-high-score",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-new-high-score-5",
+    "file": null,
+    "title": "Jeet ka dhol!",
+    "category": "new-high-score",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "new-high-score"
+    ],
+    "event": "new-high-score",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-5-1",
+    "file": null,
+    "title": "Paanch ka punch!",
+    "category": "combo-5",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-5"
+    ],
+    "event": "combo-5",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-5-2",
+    "file": null,
+    "title": "Combo shuru!",
+    "category": "combo-5",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-5"
+    ],
+    "event": "combo-5",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-5-3",
+    "file": null,
+    "title": "Aag laga di!",
+    "category": "combo-5",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-5"
+    ],
+    "event": "combo-5",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-5-4",
+    "file": null,
+    "title": "Wah runner!",
+    "category": "combo-5",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-5"
+    ],
+    "event": "combo-5",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-5-5",
+    "file": null,
+    "title": "Level up!",
+    "category": "combo-5",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-5"
+    ],
+    "event": "combo-5",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-10-1",
+    "file": null,
+    "title": "Das dhamaka!",
+    "category": "combo-10",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-10"
+    ],
+    "event": "combo-10",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-10-2",
+    "file": null,
+    "title": "Double taali!",
+    "category": "combo-10",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-10"
+    ],
+    "event": "combo-10",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-10-3",
+    "file": null,
+    "title": "Kamaal kar diya!",
+    "category": "combo-10",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-10"
+    ],
+    "event": "combo-10",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-10-4",
+    "file": null,
+    "title": "Full power!",
+    "category": "combo-10",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-10"
+    ],
+    "event": "combo-10",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-10-5",
+    "file": null,
+    "title": "Dhoom macha!",
+    "category": "combo-10",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-10"
+    ],
+    "event": "combo-10",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-25-1",
+    "file": null,
+    "title": "Pachchis pe pachchis!",
+    "category": "combo-25",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-25"
+    ],
+    "event": "combo-25",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-25-2",
+    "file": null,
+    "title": "Legend mode!",
+    "category": "combo-25",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-25"
+    ],
+    "event": "combo-25",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-25-3",
+    "file": null,
+    "title": "Sabha hil gayi!",
+    "category": "combo-25",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-25"
+    ],
+    "event": "combo-25",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-25-4",
+    "file": null,
+    "title": "Mahaan runner!",
+    "category": "combo-25",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-25"
+    ],
+    "event": "combo-25",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-combo-25-5",
+    "file": null,
+    "title": "Record machine!",
+    "category": "combo-25",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "combo-25"
+    ],
+    "event": "combo-25",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-chaos-1",
+    "file": null,
+    "title": "Sabha mein hungama!",
+    "category": "chaos",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "chaos"
+    ],
+    "event": "chaos",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-chaos-2",
+    "file": null,
+    "title": "Breaking tamasha!",
+    "category": "chaos",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "chaos"
+    ],
+    "event": "chaos",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-chaos-3",
+    "file": null,
+    "title": "Arre sambhalo!",
+    "category": "chaos",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "chaos"
+    ],
+    "event": "chaos",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-chaos-4",
+    "file": null,
+    "title": "Kursi hil gayi!",
+    "category": "chaos",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "chaos"
+    ],
+    "event": "chaos",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-chaos-5",
+    "file": null,
+    "title": "Full gadbad!",
+    "category": "chaos",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "chaos"
+    ],
+    "event": "chaos",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-magnet-1",
+    "file": null,
+    "title": "Samosa kheecho!",
+    "category": "magnet",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "magnet"
+    ],
+    "event": "magnet",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-magnet-2",
+    "file": null,
+    "title": "Aao coins!",
+    "category": "magnet",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "magnet"
+    ],
+    "event": "magnet",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-magnet-3",
+    "file": null,
+    "title": "Magnet magic!",
+    "category": "magnet",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "magnet"
+    ],
+    "event": "magnet",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-magnet-4",
+    "file": null,
+    "title": "Sab idhar!",
+    "category": "magnet",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "magnet"
+    ],
+    "event": "magnet",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-magnet-5",
+    "file": null,
+    "title": "Khinch ke aao!",
+    "category": "magnet",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "magnet"
+    ],
+    "event": "magnet",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-shield-1",
+    "file": null,
+    "title": "Jugaad zindabad!",
+    "category": "shield",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "shield"
+    ],
+    "event": "shield",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-shield-2",
+    "file": null,
+    "title": "Bachav kavach!",
+    "category": "shield",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "shield"
+    ],
+    "event": "shield",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-shield-3",
+    "file": null,
+    "title": "Shield on!",
+    "category": "shield",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "shield"
+    ],
+    "event": "shield",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-shield-4",
+    "file": null,
+    "title": "Tension not!",
+    "category": "shield",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "shield"
+    ],
+    "event": "shield",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-shield-5",
+    "file": null,
+    "title": "Suraksha!",
+    "category": "shield",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "shield"
+    ],
+    "event": "shield",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jetpack-1",
+    "file": null,
+    "title": "Rocket Neta!",
+    "category": "jetpack",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jetpack"
+    ],
+    "event": "jetpack",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jetpack-2",
+    "file": null,
+    "title": "Udd chala!",
+    "category": "jetpack",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jetpack"
+    ],
+    "event": "jetpack",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jetpack-3",
+    "file": null,
+    "title": "Hawa hawai!",
+    "category": "jetpack",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jetpack"
+    ],
+    "event": "jetpack",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jetpack-4",
+    "file": null,
+    "title": "Launch ho gaya!",
+    "category": "jetpack",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jetpack"
+    ],
+    "event": "jetpack",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-jetpack-5",
+    "file": null,
+    "title": "Sky mode!",
+    "category": "jetpack",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "jetpack"
+    ],
+    "event": "jetpack",
+    "variant": 5,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-revive-1",
+    "file": null,
+    "title": "Jugaad se zinda!",
+    "category": "revive",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "revive"
+    ],
+    "event": "revive",
+    "variant": 1,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-revive-2",
+    "file": null,
+    "title": "Comeback babu!",
+    "category": "revive",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "revive"
+    ],
+    "event": "revive",
+    "variant": 2,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-revive-3",
+    "file": null,
+    "title": "Ek aur mauka!",
+    "category": "revive",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "revive"
+    ],
+    "event": "revive",
+    "variant": 3,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-revive-4",
+    "file": null,
+    "title": "Phir se shuru!",
+    "category": "revive",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "revive"
+    ],
+    "event": "revive",
+    "variant": 4,
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "runner-revive-5",
+    "file": null,
+    "title": "Ab sambhal ke!",
+    "category": "revive",
+    "tags": [
+      "runner",
+      "procedural-placeholder"
+    ],
+    "duration": 0.15,
+    "bestFitSituations": [
+      "revive"
+    ],
+    "event": "revive",
+    "variant": 5,
+    "license": "Original procedural synthesis"
   }
 ]
