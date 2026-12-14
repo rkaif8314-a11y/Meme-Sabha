@@ -1,0 +1,101 @@
+[
+  {
+    "id": "shock",
+    "file": null,
+    "title": "Arre Baap Re!",
+    "category": "shock",
+    "tags": [
+      "surprise",
+      "reaction"
+    ],
+    "duration": 0.55,
+    "bestFitSituations": [
+      "shock"
+    ],
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "roast",
+    "file": null,
+    "title": "Savage Reply",
+    "category": "roast",
+    "tags": [
+      "comeback"
+    ],
+    "duration": 0.55,
+    "bestFitSituations": [
+      "roast"
+    ],
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "victory",
+    "file": null,
+    "title": "Jeet Gaye!",
+    "category": "victory",
+    "tags": [
+      "win"
+    ],
+    "duration": 0.65,
+    "bestFitSituations": [
+      "victory"
+    ],
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "fail",
+    "file": null,
+    "title": "System Fail",
+    "category": "fail",
+    "tags": [
+      "oops"
+    ],
+    "duration": 0.6,
+    "bestFitSituations": [
+      "fail"
+    ],
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "sad",
+    "file": null,
+    "title": "Dukh Dard",
+    "category": "sad",
+    "tags": [
+      "cry"
+    ],
+    "duration": 0.7,
+    "bestFitSituations": [
+      "sad"
+    ],
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "awkward",
+    "file": null,
+    "title": "Cricket Silence",
+    "category": "awkward",
+    "tags": [
+      "silence"
+    ],
+    "duration": 0.55,
+    "bestFitSituations": [
+      "awkward"
+    ],
+    "license": "Original procedural synthesis"
+  },
+  {
+    "id": "desi-bgm",
+    "file": null,
+    "title": "Dhol Dhamaal",
+    "category": "desi-bgm",
+    "tags": [
+      "party"
+    ],
+    "duration": 0.7,
+    "bestFitSituations": [
+      "desi-bgm"
+    ],
+    "license": "Original procedural synthesis"
+  }
+]
