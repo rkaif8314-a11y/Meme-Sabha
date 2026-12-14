@@ -1,22 +1,37 @@
 # Sabha Runner — feature branch
 
-## Included in this milestone
-- Phaser 3 canvas runner scene with three lanes and geometric/emoji placeholder art.
-- Swipe + keyboard controls, 150ms input queue, auto-run speed ramp, chunk-based obstacle spawning.
-- Low/high/full blockers, coins and magnet/multiplier/shield/jetpack pickups.
-- Local best score, collision/crash/revive flow, spice-filtered roast captions.
-- Howler audio manager with five procedural WAV tone variants per trigger, category cooldowns, priority and max-three voice pool.
-- HUD/debug overlay and character selection.
+A new main mode for Meme Sabha, implemented as a Phaser 3 canvas game with a React HUD.
 
-## Route
-Visit `/runner`.
+## Play
+Run `npm install` then `npm run dev`, and visit `http://localhost:3000/runner`. The home page links to Sabha Runner.
+
+## Implemented in this branch
+- Three-lane auto-runner with a Phaser 3 canvas and placeholder geometric/emoji art.
+- Swipe controls and Arrow/WASD controls; inputs are queued and consumed on the next game tick with a 150ms expiry window.
+- Jump and slide states, lane switching, forgiving lane/vertical collision windows, crash shake and short slow-motion.
+- Speed ramps every 10 seconds, capped at 2.5x. Random chaos event flips the scene, animates obstacle rotation, boosts speed and triggers a surprise cue for five seconds.
+- Twelve shuffled obstacle chunks. The patterns leave at least one lane open; the same chunk is not repeated back-to-back.
+- Low obstacles (jump), high obstacles (slide), full blockers (switch lane), samosa coins and magnet / multiplier / shield / jetpack pickups.
+- Score from distance and samosa pickups, combo milestones, local best score, one 20-samosa Jugaad revive, chaser after revive and second-crash game over.
+- Spice-tiered roast captions: 60 unique Hinglish lines across Mild, Medium and Full Desi.
+- Howler audio manager preloads five synthesized WAV variants per runner event, avoids immediate variant repeats, applies cooldowns and prioritizes critical cues with a three-sound cap.
+- HUD, selectable fictional archetype, pause/resume countdown, tab-blur pause, high-score celebration and FPS/speed/active-audio debug stats.
+- Runner event variants are recorded in `public/sounds/sounds.json`; license validation script checks manifest metadata and local files.
 
 ## Controls
-Arrow keys / WASD; swipe left/right/up/down on touch.
+- Left/right arrows or A/D: change lane.
+- Up arrow or W: jump.
+- Down arrow or S: slide.
+- Touch: swipe in the desired direction.
+- On-screen Pause button pauses; returning to the tab resumes with a 3-2-1 countdown.
 
-## Notes / limitations to verify
-- Audio variants are synthesized placeholder tones, not real Hindi meme recordings. Replace them with licensed/user-owned recordings before public release.
-- Character sprites are temporary emoji/geometric placeholders.
-- Validate Phaser/Howler lifecycle and production build in the actual Vercel build environment.
-- Chunk catalog contains 12 patterns; extend and playtest for balance.
-- Pause/resume countdown and collision timings need real-device playtesting.
+## Audio and art status
+The five variants per event are **procedurally generated placeholder tones with text labels**, not authentic Hindi meme recordings. Replace them with user-owned or appropriately licensed recordings when supplied. The audio manager uses Howler and is structured for replacement. Placeholder characters/obstacles use emoji and simple shapes; original animated SVG/Lottie characters are a later art pass.
+
+The license script validates the manifest's declared license value and file presence. It does not independently establish copyright ownership or verify a provider's terms.
+
+## Verification
+A GitHub Actions workflow at `.github/workflows/build.yml` runs `npm install` and `npm run build` on pushes to main/feature branches and pull requests. Check its status before merging/deploying. The game also needs browser/device playtesting for input feel, hitboxes, pause behavior, FPS and audio autoplay policies.
+
+## Product constraints
+All characters are fictional parody archetypes. Humor targets everyday situations and fictional character types, not protected groups.
